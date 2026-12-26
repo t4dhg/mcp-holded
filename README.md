@@ -15,6 +15,8 @@
 [![npm downloads](https://img.shields.io/npm/dm/@t4dhg/mcp-holded.svg)](https://www.npmjs.com/package/@t4dhg/mcp-holded)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-listed-2d6a4f)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.t4dhg%2Fmcp-holded/versions/latest)
 [![t4dhg/mcp-holded MCP server](https://glama.ai/mcp/servers/t4dhg/mcp-holded/badges/score.svg)](https://glama.ai/mcp/servers/t4dhg/mcp-holded)
+[![Audited by AddonAudit](https://addonaudit.com/badges/io-github-t4dhg-mcp-holded.svg)](https://addonaudit.com/addon/io-github-t4dhg-mcp-holded/)
+[![Listed on MCPServers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/t4dhg/mcp-holded)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://modelcontextprotocol.io/)
 
 _A community project. Not affiliated with, endorsed by, or supported by Holded. "Holded" and the Holded logo are trademarks of their owner, used here to identify the API this server speaks to._
