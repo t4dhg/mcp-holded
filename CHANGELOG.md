@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.0.1] - 2026-12-26
+
+### Security
+
+- Refresh the lockfile to patched releases of `hono`, `cross-spawn`, `vite` and `minimatch`, and raise the floors of the `vite` development dependency and the `minimatch` override. Fresh installs of 4.0.0 already resolve the patched `hono` and `cross-spawn`, and the other two are development tools, so the server behaves as in 4.0.0.
+
+### Documentation
+
+- Link the AddonAudit report and the MCPServers.org listing from the README.
+
 ## [4.0.0] - 2026-11-09
 
 ### Security
